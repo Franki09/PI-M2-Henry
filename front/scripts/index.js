@@ -1,11 +1,16 @@
-// console.log(tempData);
 
 const cajaPeliculas = document.getElementById("cajaPeliculas");
 
-const cards = tempData.map(movie => {
-  const card = document.createElement("div");
-  card.className = "peliIndividual";
-  card.innerHTML = `
+$.get("https://students-api.up.railway.app/movies", (data) => {
+  const cards = renderCards(data)
+  cajaPeliculas.append(...cards);
+});
+
+function renderCards(data) {
+  return data.map(movie => {
+    const card = document.createElement("div");
+    card.className = "peliIndividual";
+    card.innerHTML = `
     
     <h2>${movie.title}</h2>
     <p>Año:${movie.year}</p>
@@ -15,7 +20,7 @@ const cards = tempData.map(movie => {
     <p>Género: ${movie.genre.join(", ")}</p>
     <p>Calificación: ${movie.rate}</p>
   `;
-  return card;
-});
+    return card;
+  });
+};
 
-cajaPeliculas.append(...cards);

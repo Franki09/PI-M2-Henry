@@ -1,0 +1,81 @@
+/* reset.css */
+
+/* 1. Elimina márgenes, padding y bordes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 0;
+}
+
+/* 2. Ajustes en HTML5 para mejorar compatibilidad */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+main,
+menu,
+nav,
+section,
+summary {
+    display: block;
+}
+
+/* 3. Ajustes en la tipografía */
+body {
+    line-height: 1;
+    font-family: sans-serif;
+    background-color: #fff;
+    color: #000;
+}
+
+/* 4. Elimina estilo de listas */
+ol,
+ul {
+    list-style: none;
+}
+
+/* 5. Elimina estilo de enlaces */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 6. Elimina estilo de citas */
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+    content: '';
+    content: none;
+}
+
+/* 7. Elimina estilo de tablas */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* 8. Asegura que botones e inputs hereden fuente */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+/* 9. Corrige estilo de botones */
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}

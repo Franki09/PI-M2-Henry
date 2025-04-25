@@ -18,9 +18,10 @@ function renderCards(data) {
     <p>Director:${movie.director}</p>
     <p>Duración: ${movie.duration}</p>
     <p>Género: ${movie.genre.join(", ")}</p>
-    <p>Calificación: ${movie.rate}</p>
-  `;
+    <p>Calificación: ${movie.rate}</p>  `;
     return card;
   });
 };
+
+
 

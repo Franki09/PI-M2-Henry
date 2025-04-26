@@ -1,27 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Museo de Peliculas</title>
+    <link rel="icon" href="./Assets/logopag.png" type="image/png" />
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Museo de Peliculas</title>
-  <link rel="icon" href="./Assets/logopag.png" type="image/png">
+    <link rel="stylesheet" href="./Css/reset.css" />
 
-  <link rel="stylesheet" href="./Css/reset.css">
-
-
-  <!-- ? Bootstrap  -->
-  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
+    <!-- ? Bootstrap  -->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous"> -->
-  <!-- ? Bootstrap  -->
+    <!-- ? Bootstrap  -->
 
-  <link rel="stylesheet" href="./Css/styles.css">
+    <link rel="stylesheet" href="./Css/styles.css" />
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 
-
-  <!--* Bootstrap JS -->
-  <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+    <!--* Bootstrap JS -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
     crossorigin="anonymous"></script>
 
@@ -32,42 +29,41 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.min.js"
     integrity="sha384-VQqxDN0EQCkWoxt/0vsQvZswzTHUVOImccYmSyhJTp7kGtPed0Qcx8rK9h9YEgx+"
     crossorigin="anonymous"></script> -->
-  <!--* Bootstrap JS -->
+    <!--* Bootstrap JS -->
+  </head>
 
-</head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="./pages/Agregar Pelis.html">Agregar Peliculas</a></li>
+          <li>
+            <a href="./pages/Donde ver.html">Donde ver estas peliculas</a>
+          </li>
+          <li><a href="./pages/pagina adicional.html">Placeholder</a></li>
+        </ul>
+      </nav>
+    </header>
 
-<body>
+    <main>
+      <section class="contPadre">
+        <div class="cajaIntro">
+          <h1>Bienvenido al Museo de las Peliculas!</h1>
+          <p>
+            En esta pagina podras visualizar un listado de peliculas junto con
+            su fecha de creacion, director, duracion, genero y rating. Incluso
+            podras agregar tus peliculas favoritas para que formen parte de este
+            museo!
+          </p>
+        </div>
 
-  <header>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="./pages/Agregar Pelis.html">Agregar
-            Peliculas</a></li>
-        <li><a href="./pages/Donde ver.html">Donde
-            ver estas peliculas</a></li>
-        <li><a href="./pages/pagina adicional.html">Placeholder</a></li>
-      </ul>
-    </nav>
-  </header>
+        <h2>Las Peliculas</h2>
 
-  <main>
-    <section class="contPadre">
-      <div class="cajaIntro">
-        <h1>Bienvenido al Museo de las Peliculas!</h1>
-        <p>En esta pagina podras visualizar un listado de peliculas junto con su fecha de creacion, director, duracion,
-          genero y rating. Incluso podras agregar tus peliculas favoritas para que formen parte de este museo!</p>
-      </div>
+        <div id="cajaPeliculas"></div>
+      </section>
+    </main>
 
-      <h2>Las Peliculas</h2>
-
-      <div id="cajaPeliculas">
-      </div>
-
-    </section>
-  </main>
-
-  <script src="./public/bundle.js"></script>
-</body>
-
+    <script src="./public/bundle.js"></script>
+  </body>
 </html>

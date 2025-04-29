@@ -5,15 +5,16 @@ const cajaPeliculas = document.getElementById("cajaPeliculas");
 
 const fetchMovies = async () => {
   try {
-    const response = await axios.get(
-      "https://students-api.up.railway.app/movies"
-    );
-    const movies = response.data;
-    const cards = renderCards(movies);
+    const { data } = await axios("https://students-api.up.railway.app/movies");
+    //  axios sin nada es por defecto axios.get
+    const cards = renderCards(data);
     cajaPeliculas.append(...cards);
-    // * CARDS equivale al array que devolvió RENDER CARDS, y RENDER CARDS devuelve el array que creó MAP.
+    // CARDS equivale al array que devolvió RENDER CARDS, y RENDER CARDS devuelve el array que creó MAP.
   } catch (err) {
-    console.log("Hubo un error. Verifica que el codigo o url esten correctos");
+    console.log(
+      "Hubo un error. Verifica que el codigo o url esten correctos",
+      err
+    );
   }
 };
 

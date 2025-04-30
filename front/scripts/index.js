@@ -5,7 +5,7 @@ const cajaPeliculas = document.getElementById("cajaPeliculas");
 
 const fetchMovies = async () => {
   try {
-    const { data } = await axios("https://students-api.up.railway.app/movies");
+    const { data } = await axios("http://localhost:3000/movies");
     //  axios sin nada es por defecto axios.get
     const cards = renderCards(data);
     cajaPeliculas.append(...cards);

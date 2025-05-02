@@ -41,39 +41,76 @@
         Completa las casillas siguientes para agregar una pelicula
       </h2>
 
-      <form class="cajaFormulario">
+      <form class="cajaFormulario needs-validation" novalidate>
+        <!-- * Titulo -->
         <div class="mb-3">
           <label for="tituloPelicula" class="form-label"
             >Nombre de la pelicula</label
           >
-          <input type="text" class="form-control" id="tituloPelicula"
-          //aria-describedby="emailHelp" />
+          <input
+            type="text"
+            class="form-control"
+            id="tituloPelicula"
+            placeholder="Ej: John Wick"
+            required
+          />
+          <div class="invalid-feedback">
+            Porfavor, coloque un nombre de pelicula.
+          </div>
         </div>
 
+        <!-- * Año -->
         <div class="mb-3">
           <label for="anioPelicula" class="form-label"
             >Año en el que salio la pelicula</label
           >
-          <input type="number" class="form-control" id="anioPelicula" />
-          <!-- aria-describedby="emailHelp"  -->
+          <input
+            type="number"
+            class="form-control"
+            id="anioPelicula"
+            placeholder="Ej: 2014"
+            required
+          />
+          <div class="invalid-feedback">
+            Porfavor, coloque el año en el que salio la pelicula.
+          </div>
         </div>
 
+        <!-- * Director -->
         <div class="mb-3">
           <label for="directorPelicula" class="form-label"
-            >Director de la pelicula</label
+            >Director principal de la pelicula</label
           >
-          <input type="text" class="form-control" id="directorPelicula"
-          //aria-describedby="emailHelp" />
+          <input
+            type="text"
+            class="form-control"
+            id="directorPelicula"
+            placeholder="Ej: Chad Stahelski"
+            required
+          />
+          <div class="invalid-feedback">
+            Porfavor, coloque el nombre del director principal.
+          </div>
         </div>
 
+        <!-- * Duracion -->
         <div class="mb-3">
           <label for="duracionPelicula" class="form-label"
             >Duracion de la pelicula</label
           >
-          <input type="number" class="form-control" id="duracionPelicula"
-          //aria-describedby="emailHelp" />
+          <input
+            type="text"
+            class="form-control"
+            id="duracionPelicula"
+            placeholder="Ej: 1 h 35 min"
+            required
+          />
+          <div class="invalid-feedback">
+            Porfavor, coloque la duracion de la pelicula.
+          </div>
         </div>
 
+        <!-- * Generos -->
         <p>
           Selecciona el genero de la pelicula
           <strong>(Puedes seleccionar varios)</strong>
@@ -136,31 +173,48 @@
           </div>
         </div>
 
+        <!-- * Rating -->
         <div class="mb-3">
           <label for="ratingPelicula" class="form-label"
             >Introduce el rating de la pelicula</label
           >
-          <input type="number" class="form-control" id="ratingPelicula"
-          //aria-describedby="emailHelp" />
+          <input
+            type="number"
+            class="form-control"
+            id="ratingPelicula"
+            placeholder="Ej: 7,5"
+            required
+          />
+          <div class="invalid-feedback">
+            Por favor, coloca un rating valido <strong>(0-10)</strong>
+          </div>
+
+          <!-- * Imagen -->
+          <div class="mb-3">
+            <label for="posterPelicula" class="form-label"
+              >Introduce una imagen del poster de la pelicula
+              <strong>(Link)</strong></label
+            >
+            <input
+              type="url"
+              class="form-control"
+              id="posterPelicula"
+              placeholder="Ej: https://www.example.com/images/photo.jpg"
+              required
+            />
+            <div class="invalid-feedback">Por favor, coloca una URL</div>
+          </div>
         </div>
 
-        <div class="mb-3">
-          <label for="posterPelicula" class="form-label"
-            >Introduce una imagen del poster de la pelicula
-            <strong>(Link)</strong></label
-          >
-          <input type="url" class="form-control" id="posterPelicula"
-          //aria-describedby="emailHelp" />
-        </div>
-
+        <!-- * Botones -->
         <div class="botones">
           <button type="submit" class="btn btn-primary">Crear Pelicula</button>
-          <button type="submit" class="btn btn-danger">Limpiar Casillas</button>
+          <button type="reset" class="btn btn-danger">Limpiar Casillas</button>
         </div>
       </form>
     </main>
 
-    <!-- * Bootstrap JS -->
+    <!-- ! Bootstrap JS -->
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
@@ -178,6 +232,7 @@
       integrity="sha384-VQqxDN0EQCkWoxt/0vsQvZswzTHUVOImccYmSyhJTp7kGtPed0Qcx8rK9h9YEgx+"
       crossorigin="anonymous"
     ></script>
-    <!-- * Bootstrap JS -->
+    <!-- ! Bootstrap JS -->
+    <script src="../scripts/formValidation.js"></script>
   </body>
 </html>

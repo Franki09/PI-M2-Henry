@@ -1,13 +1,23 @@
 header {
   background-color: rgb(171, 0, 0);
   width: 100%;
-  height: 60px;
+  height: 70px;
 }
 
-h1,
-h2,
-h3 {
-  color: #f5f5f5;
+.tituloConDesc {
+  text-align: center;
+  padding: 10px;
+  font-size: 35px;
+  color: orangered;
+}
+
+.tituloSinDesc {
+  text-align: center;
+  padding: 30px;
+  color: orangered;
+}
+
+.sombraLetras {
   text-shadow: 2px 2px 4px hsla(0, 0%, 0%, 0.8),
     -2px -2px 4px rgba(0, 0, 0, 0.8), 2px -2px 4px rgba(0, 0, 0, 0.8),
     -2px 2px 4px rgba(0, 0, 0, 0.8);
@@ -18,7 +28,8 @@ ul {
   display: flex;
   justify-content: space-around;
   align-items: center;
-  height: 60px;
+  height: 70px;
+  list-style: none;
 }
 
 li {
@@ -30,7 +41,10 @@ li {
     0 0 45px rgba(255, 215, 0, 0.3);
   padding: 10px 20px;
   text-align: center;
-  font-family: Arial, sans-serif;
+  font-family: "Ewert", serif;
+  font-size: 22px;
+  color: black;
+  list-style: none;
 }
 
 body {
@@ -151,19 +165,29 @@ h2 {
   gap: 10px;
 }
 
-.tituloPagina {
-  text-align: center;
-  padding: 20px;
-}
-
 /* Css de donde ver */
 
 .container {
-  color: white;
+  height: 30em;
   background-color: #970c0cb2;
-  padding: 10px;
   margin: auto;
   margin-top: 10px;
+}
+
+.col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+a img {
+  border: transparent;
+  transition: transform 0.3s ease;
+}
+
+a:hover img {
+  border: solid #ffd700 10px;
+  transform: scale(1.1);
 }
 
 /* Css de Directores */

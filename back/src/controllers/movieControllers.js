@@ -1,10 +1,7 @@
 const movieServices = require("../services/movieService");
 
 const movieController = async (req, res) => {
-  console.log("Hola");
-
   try {
-    console.log("Estas son las movies", movies);
     const movies = await movieServices.getMovies();
 
     res.status(200).json({ movies });

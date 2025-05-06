@@ -5,11 +5,11 @@ const movieSchema = new mongoose.Schema({
   year: Number,
   director: String,
   duration: String,
-  genre: Array,
+  genre: [String],
   rate: Number,
   poster: String,
 });
 
 const Movie = mongoose.model("Movie", movieSchema);
 
-module.export = Movie;
+module.exports = Movie;

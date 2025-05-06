@@ -1,7 +1,10 @@
 const Movie = require("../models/Movie");
 
 const getMovies = async () => {
-  return await Movie.find();
+  const movies = await Movie.find();
+  // console.log(movies);
+
+  return movies;
 };
 
-module.exports = getMovies;
+module.exports = { getMovies };

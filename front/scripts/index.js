@@ -7,7 +7,6 @@ const fetchMovies = async () => {
   try {
     const { data } = await axios("http://localhost:3000/movies");
     console.log(data);
-
     //  axios sin nada es por defecto axios.get
     const cards = renderCards(data.movies);
     cajaPeliculas.append(...cards);

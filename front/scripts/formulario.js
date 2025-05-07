@@ -1,8 +1,9 @@
 const axios = require("axios");
 
-document.addEventListener("DOMContentLoaded", () => {
-  "use strict";
+// document.addEventListener("DOMContentLoaded", () => {
+//   "use strict";
 
+const formulario = () => {
   const forms = document.querySelectorAll(".needs-validation");
 
   // Recorrer todos esos formularios y prevenir el envío si no son válidos
@@ -10,6 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     form.addEventListener("submit", (event) => {
       event.preventDefault();
 
+      form.classList.add("was-validated");
       if (!form.checkValidity()) {
         event.stopPropagation();
       } else {
@@ -27,8 +29,6 @@ document.addEventListener("DOMContentLoaded", () => {
           poster: document.querySelector("#posterPelicula").value,
         };
 
-        form.classList.add("was-validated");
-
         axios
           .post("http://localhost:3000/movies", newMovie)
           .then((res) => {
@@ -42,4 +42,6 @@ document.addEventListener("DOMContentLoaded", () => {
       false;
     });
   });
-})();
+};
+
+module.exports = formulario;

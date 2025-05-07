@@ -5,6 +5,7 @@ header {
 }
 
 .tituloConDesc {
+  font-family: "Chewy", system-ui;
   text-align: center;
   padding: 10px;
   font-size: 35px;
@@ -12,9 +13,15 @@ header {
 }
 
 .tituloSinDesc {
+  font-family: "Chewy", system-ui;
   text-align: center;
   padding: 30px;
   color: orangered;
+}
+
+.descPagina {
+  font-size: 25px;
+  font-family: "Shadows Into Light Two", cursive;
 }
 
 .sombraLetras {
@@ -34,7 +41,7 @@ ul {
 
 li {
   all: unset;
-  background: linear-gradient(45deg, #ffd700, #ffcc00);
+  background-color: #ffd900;
   border: 2px solid white;
   border-radius: 10px;
   box-shadow: 0 0 15px rgba(255, 215, 0, 0.7), 0 0 30px rgba(255, 215, 0, 0.5),
@@ -44,7 +51,46 @@ li {
   font-family: "Ewert", serif;
   font-size: 22px;
   color: black;
-  list-style: none;
+
+  transition: background-color 0.3s ease;
+}
+
+a {
+  color: black !important;
+  text-decoration: none !important;
+  max-height: fit-content;
+}
+
+li:hover {
+  animation: titilar 0.8s infinite, temblar 0.3s infinite;
+}
+
+@keyframes titilar {
+  0%,
+  100% {
+    background-color: 45deg, #ffd700, #ffcc00;
+  }
+  50% {
+    background-color: red;
+  }
+}
+
+@keyframes temblar {
+  0% {
+    transform: translate(0px, 0px);
+  }
+  25% {
+    transform: translate(1px, -1px);
+  }
+  50% {
+    transform: translate(-1px, 1px);
+  }
+  75% {
+    transform: translate(1px, 1px);
+  }
+  100% {
+    transform: translate(0px, 0px);
+  }
 }
 
 body {
@@ -154,10 +200,41 @@ h2 {
   margin: auto;
 }
 
+.mb-3 {
+  padding-bottom: 5px;
+}
+
 .cajaGeneros {
+  max-height: 30px;
   display: flex;
   justify-content: center;
   gap: 15px;
+}
+
+.form-label {
+  color: white;
+  font-style: oblique;
+  text-decoration: underline;
+  font-size: 25px;
+}
+
+.textoGeneros {
+  font-style: oblique;
+  text-decoration: underline;
+  font-size: 25px;
+}
+
+.invalid-feedback {
+  color: yellow;
+}
+
+#feedbackGeneros {
+  color: white;
+  padding-bottom: 20px;
+}
+
+#labelPoster {
+  margin-top: 20px;
 }
 
 .botones {
@@ -208,6 +285,15 @@ a:hover img {
 
 .titDirectores {
   padding-bottom: 20px;
+  font-size: 30px;
+  font-family: "New Rocker", system-ui;
+  color: black;
+}
+
+.descDirectores {
+  font-family: "Akaya Kanadaka", system-ui;
+  font-size: 20px;
+  color: aliceblue;
 }
 
 .infoDirector {
@@ -223,10 +309,12 @@ a:hover img {
 .imagenesDirector {
   flex: 1;
   position: relative;
-  top: 20px;
-  left: 80px;
   width: fit-content;
   height: fit-content;
+  top: 20px;
+  left: 80px;
+  display: inline-block;
+
   /* border: solid black 5px; */
 }
 
@@ -234,7 +322,7 @@ a:hover img {
   width: 50%;
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
-  position: relative;
+  position: absolute;
   z-index: 1;
 }
 
@@ -242,6 +330,7 @@ a:hover img {
   width: 50%;
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  position: absolute;
   z-index: 2;
 }
 
